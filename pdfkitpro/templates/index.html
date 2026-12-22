@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PDFKit Pro — Merge, Split &amp; Convert PDFs</title>
+<meta name="description" content="Merge, split, extract and rotate PDF pages, or turn images into a PDF. Files are processed in memory and never stored.">
+<link rel="stylesheet" href="/static/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23e5484d'/><text x='50' y='66' font-size='44' text-anchor='middle' fill='white' font-family='Arial' font-weight='bold'>P</text></svg>">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><span class="logo">P</span> PDFKit <strong>Pro</strong></div>
+  <div class="privacy">🔒 Processed in memory · never stored · max {{ max_mb }} MB</div>
+</header>
+
+<main>
+  <section class="hero">
+    <h1>Every PDF job, one clean tool.</h1>
+    <p>Merge files, split by page range, pull out the pages you need, fix sideways scans,
+       or turn photos into a PDF — without uploading your documents to a sketchy site.</p>
+  </section>
+
+  <nav class="tools" id="tools">
+    <button data-tool="merge" class="active">🧩 Merge PDFs</button>
+    <button data-tool="split">✂️ Split</button>
+    <button data-tool="extract">📄 Extract pages</button>
+    <button data-tool="rotate">🔄 Rotate</button>
+    <button data-tool="images">🖼️ Images → PDF</button>
+  </nav>
+
+  <section class="panel">
+    <div class="drop" id="drop">
+      <div class="drop-icon">⬆️</div>
+      <p id="dropText"><strong>Drop PDF files here</strong> or click to browse</p>
+      <p class="hint" id="dropHint">Add two or more PDFs, drag to reorder, then merge.</p>
+      <input type="file" id="picker" multiple accept="application/pdf" hidden>
+    </div>
+
+    <ul class="filelist" id="filelist"></ul>
+
+    <div class="options" id="options"></div>
+
+    <div class="preview" id="preview" hidden>
+      <h3 id="previewTitle"></h3>
+      <div class="thumbs" id="thumbs"></div>
+    </div>
+
+    <button class="go" id="go" disabled>Merge PDFs</button>
+    <p class="status" id="status" role="status"></p>
+  </section>
+
+  <section class="features">
+    <div><h3>Private by design</h3><p>Files live only in server memory for the seconds the job takes. Nothing is saved, logged or shared.</p></div>
+    <div><h3>See every page</h3><p>Page thumbnails, page count and file size are shown before you commit — no guessing which pages you picked.</p></div>
+    <div><h3>Honest limits</h3><p>Password-protected PDFs are refused with a clear message, and bad page ranges tell you exactly what's wrong.</p></div>
+  </section>
+</main>
+
+<footer>Built by <strong>Zohaib Ullah</strong> — Full-Stack Developer · Open source (MIT)</footer>
+<script src="/static/app.js"></script>
+</body>
+</html>
